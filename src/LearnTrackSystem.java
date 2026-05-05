@@ -1,5 +1,3 @@
-import entity.Student;
-import entity.Course;
 import entity.Enrollment;
 
 import java.util.ArrayList;
